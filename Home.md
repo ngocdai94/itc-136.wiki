@@ -1,5 +1,5 @@
 # Welcome to the itc-136 wiki!
-## I. Here is a vim check sheet: [VIM](https://www.keycdn.com/blog/vim-commands)
+## I. Here is a vim cheat sheet: [VIM](https://www.keycdn.com/blog/vim-commands)
 
 ## II. GitHub Licensing
 ### 1. GNU Lesser General Public License v3 (LGPL-3.0): [GNU v3](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-(lgpl-3))
