@@ -37,3 +37,6 @@ Let's say we have finished a project about Bluetooth connection between devices 
 
 Looking at [How to Choose a GitHub License](https://choosealicense.com), we can easily see that "I want it simple and permissive" and "I care about sharing improvements" would be a good option for the license that we are looking for. However, which one should we choose?
 
+If we take a closer look at the [GNU General Public License v3.0](https://choosealicense.com/licenses/gpl-3.0/), we can see that the GNU GPLv3 has some conditions that users must do when they want to use your code such as disclose source, license and copyright notice, and same license, and state changes. Therefore, if we care so much about all the hard work that we put it to make the software, GNU GPLv3 is the option to go.
+
+However, if we feel that our software is very common and your version is much better, the [MIT License](https://choosealicense.com/licenses/mit/) is a good option in this case. Choosing this license, the users will only have to include the license and copyright notice when they use our source code.
