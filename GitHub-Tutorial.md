@@ -61,5 +61,3 @@ If we take a closer look at the [GNU General Public License v3.0](https://choose
 However, if we feel that our software is very common and your version is much better, the [MIT License](https://choosealicense.com/licenses/mit/) is a good option in this case. Choosing this license, the users will only have to include the license and copyright notice when they use our source code.
 
 To create a license on the repository, we can add the "LICENSE" or "LICENSE.txt" to our root repository. For more information, take a look at [How to License Your Repository](https://help.github.com/articles/licensing-a-repository/).
-
-<footer> This is a footer. </footer>
