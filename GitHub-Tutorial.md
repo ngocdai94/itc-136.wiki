@@ -51,8 +51,6 @@ With this license type, users are allowed to share and adapt the source code for
 ### 4. Other License Types and How to Choose Them
 There are a lot of licenses on GitHub, and people often found themselves getting lost when choosing a license for their repositories. Fortunately, there is an open source website that lists all of the types of license in one place. To get more information, take a look at this website, [How to Choose a GitHub License](https://choosealicense.com)
 
-<footer> This is a footer. </footer>
-
 ## III. License Choosing Example
 Let's say we have finished a project about Bluetooth connection between devices for about 3 months. We all know that how hard it is to create a software project. In addition, we want to share your code and help other friends/partners, or we want the community to contribute to our code, and improve the software we created. However, we also want that users will not steal your code and claim that they are the one to build the software. Therefore, we need to have a license on our GitHub repository to ensure that, we are the one own the software. 
 
@@ -63,3 +61,5 @@ If we take a closer look at the [GNU General Public License v3.0](https://choose
 However, if we feel that our software is very common and your version is much better, the [MIT License](https://choosealicense.com/licenses/mit/) is a good option in this case. Choosing this license, the users will only have to include the license and copyright notice when they use our source code.
 
 To create a license on the repository, we can add the "LICENSE" or "LICENSE.txt" to our root repository. For more information, take a look at [How to License Your Repository](https://help.github.com/articles/licensing-a-repository/).
+
+<footer> This is a footer. </footer>
