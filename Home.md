@@ -26,10 +26,29 @@ In addition, users have to include the original sources. A list of requirements 
 * Include Copyright
 * Include Install Instructions
 
-### 2. Creative Commons: [CC](https://creativecommons.org/licenses/by/1.0/)
+### 2. MIT License: [MIT ](https://tldrlegal.com/license/mit-license)
+Another common license on GitHub is MIT. According to tldrlegal website, MIT `is permissive software license. Basically, you can do whatever you want as long as you include the original copyright and license notice in any copy of the software/source.  There are many variations of this license in use.`
+
+However, there are things you can/cannot and must do with MIT License.
+Things can do with MIT License:
+* Commercial Use 
+* Modify 
+* Distribute 
+* Sublicense 
+* Private Use 
+
+Things cannot do with MIT License:
+* Hold Liable 
+
+Things must do with MIT License:
+* Include copyright
+* Include license
+
+
+### 3. Creative Commons: [CC](https://creativecommons.org/licenses/by/1.0/)
 With this license type, users are allowed to share and adapt the source code for any purpose including using commercially.
 
-### 3. Other License Types and How to Choose Them
+### 4. Other License Types and How to Choose Them
 There are a lot of licenses on GitHub, and people often found themselves getting lost when choosing a license for their repositories. Fortunately, there is an open source website that lists all of the types of license in one place. To get more information, take a look at this website, [How to Choose a GitHub License](https://choosealicense.com)
 
 ## III. License Choosing Example
