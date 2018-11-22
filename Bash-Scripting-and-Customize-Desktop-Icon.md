@@ -25,9 +25,7 @@ Steps to create a custom icon using bash.
 `'Icon' is the path of the icon image `
 `Icon=/home/dainguyen/Desktop/desk_icon.png`
 
-[comment]: <> (This is a comment, it will not be included)
-[comment]: <> (in  the output file unless you use it in)
-[comment]: <> (a reference style link.)
+*/this is a comment */
 `Terminal=false`
 
 
