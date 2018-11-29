@@ -1,5 +1,9 @@
 # GitHub Setup Script 
 Source Code: [gitSetup.sh](https://github.com/ngocdai94/itc-136/blob/master/gitSetup.sh)
+
+To use this script run the command `bash gitSetup.sh`
+
+The script will ask the user for their username, email, and their GitHub Repository that they want to clone. After that it will automatically setup their username and email in the local of their clone repository.
 ```
 #!/bin/bash
 # Author: Dai Nguyen
@@ -36,6 +40,10 @@ echo "Congratulations, your git repository has been setup!"
 
 # GitHub Refresh Script 
 Source Code: [gitRefresh.sh](https://github.com/ngocdai94/itc-136/blob/master/gitRefresh.sh)
+
+To run this script, run the command `bash gitRefresh.sh`
+
+To successfully run this script, the script assumes that the users have already had their clone repository. Therefore, they only want to run the script to update their repository.
 ```
 #!/bin/bash
 # Author: Dai Nguyen
@@ -135,6 +143,10 @@ fi
 
 # Reference Script - Where am I?
 Source Code: [whereAmI.sh](https://github.com/ngocdai94/itc-136/blob/master/whereAmI.sh)
+
+Similarly, to run this script, use the command `bash whereAmI.sh`
+
+The script will run and check the user's id, sudo privileges, and list all processes running on their machine.
 ```
 #!/bin/bash
 # Author: Dai Nguyen
