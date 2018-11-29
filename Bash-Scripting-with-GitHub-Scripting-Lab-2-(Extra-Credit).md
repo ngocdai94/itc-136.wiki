@@ -4,7 +4,7 @@ Require Source Codes: [installScript.sh](https://github.com/ngocdai94/itc-136/bl
 
 Assuming the user put both of the scripts above on the Desktop directory. To install the `gitSetup.sh` to the appropriate location, the script that user want to run is `installScript.sh`. To run that script, use the command `bash installScript.sh`
 
-The script will walk the users through the process, and it will create a filename called `gitSetup.desktop`. Next, the script let them know if the file has been successfully created. When the script is finished, the user will see an executable file on the Desktop, which is called [GitSetup](https://github.com/ngocdai94/itc-136/blob/master/gitSetup.desktop)
+The script will walk the users through the process, and it will create a filename called `gitSetup.desktop` on the Desktop directory. Next, the script let them know if the file has been successfully created. When the script is finished, the user will see an executable file on the Desktop, which is called [GitSetup](https://github.com/ngocdai94/itc-136/blob/master/gitSetup.desktop)
 
 1. [installScript.sh](https://github.com/ngocdai94/itc-136/blob/master/installScript.sh)
 ``` 
