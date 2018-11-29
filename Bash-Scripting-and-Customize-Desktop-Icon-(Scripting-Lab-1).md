@@ -21,6 +21,7 @@ Version=0.1
 
 Name=Stats
 
+
 #The comment will be shown in the file properties when using navigate to it
 
 Comment=Hello ITC-136 - We are making an icon
@@ -34,6 +35,7 @@ Comment=Hello ITC-136 - We are making an icon
 
 Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"
 
+
 #'Icon' is the path of the icon image 
 
 Icon=/home/dainguyen/Desktop/desk_icon.png
@@ -45,6 +47,7 @@ Terminal=false
 #Tell the OS about this is the application
 
 Type=Application`
+
 
 #Tell the OS about the category of the file
 
