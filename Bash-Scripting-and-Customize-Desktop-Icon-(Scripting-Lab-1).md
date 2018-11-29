@@ -9,47 +9,48 @@ Steps to create a custom icon using bash.
 
 3. Copy and Paste the code below:
 
-`[Desktop Entry]`
+```
+[Desktop Entry]
 
-`#Version of Desktop`
+#Version of Desktop
 
-`Version=0.1`
-
-
-`#Name of the file will be display after the "<filename>.desktop" changed to executable`
-
-`Name=Stats`
-
-`#The comment will be shown in the file properties when using navigate to it`
-
-`Comment=Hello ITC-136 - We are making an icon`
+Version=0.1
 
 
-`#'Exec' is execute command which tell the OS to execute the command`
+#Name of the file will be display after the "<filename>.desktop" changed to executable
 
-`#'gnome-terminal' opened a new window itself `
+Name=Stats
 
-`#and so each terminal window was handled by its own separate process`
+#The comment will be shown in the file properties when using navigate to it
 
-`Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"`
-
-`#'Icon' is the path of the icon image `
-
-`Icon=/home/dainguyen/Desktop/desk_icon.png`
+Comment=Hello ITC-136 - We are making an icon
 
 
-`Terminal=false`
+#'Exec' is execute command which tell the OS to execute the command
+
+#'gnome-terminal' opened a new window itself 
+
+#and so each terminal window was handled by its own separate process
+
+Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"
+
+#'Icon' is the path of the icon image 
+
+Icon=/home/dainguyen/Desktop/desk_icon.png
 
 
-`#Tell the OS about this is the application`
-
-`Type=Application`
-
-`#Tell the OS about the category of the file`
-
-`Categories=Ultility;Application;`
+Terminal=false
 
 
+#Tell the OS about this is the application
+
+Type=Application`
+
+#Tell the OS about the category of the file
+
+Categories=Ultility;Application;
+
+```
 4. After finishing typing, save and quit.
 
 5. Change the file to executable by using "chmod +x <filename.desktop>"
