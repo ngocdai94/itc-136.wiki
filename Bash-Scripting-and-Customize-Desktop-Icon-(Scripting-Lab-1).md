@@ -60,4 +60,4 @@ Steps to create a custom icon using bash.
 sudo cp stats.sh /usr/local/bin/stats
 
 8. Finally, change the stats to executable file 
-sudo cp stats.sh /usr/local/bin/stats
+sudo chmod +x stats.sh /usr/local/bin/stats
