@@ -6,7 +6,7 @@ To use this script run the command `bash gitSetup.sh`
 The script will ask the user for their username, email, and their GitHub Repository that they want to clone. After that it will automatically setup their username and email in the local of their clone repository.
 ```
 #!/bin/bash
-# gitSetup.sh
+# Filename: gitSetup.sh
 # Author: Dai Nguyen
 # Description: This script will setup the User's GitHub
 
@@ -47,7 +47,7 @@ To run this script, run the command `bash gitRefresh.sh`
 To successfully run this script, the script assumes that the users have already had their clone repository. Therefore, they only want to run the script to update their repository.
 ```
 #!/bin/bash
-# gitRefresh.sh
+# Filename: gitRefresh.sh
 # Author: Dai Nguyen
 # Description: The script will refresh git repository status script
 
@@ -151,7 +151,7 @@ Similarly, to run this script, use the command `bash whereAmI.sh`
 The script will run and check the user's id, sudo privileges, and list all processes running on their machine.
 ```
 #!/bin/bash
-# whereAmI.sh
+# Filename: whereAmI.sh
 # Author: Dai Nguyen
 # Description: The script will print out user's information, location, and
 # sudo privilege.
