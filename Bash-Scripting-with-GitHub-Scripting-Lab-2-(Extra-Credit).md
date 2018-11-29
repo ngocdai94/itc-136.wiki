@@ -51,6 +51,9 @@ echo ""
 echo "Congratulations, you can now use the GitInstall on the Desktop!"
 ```
 
+<br />
+<br />
+
 
 2. [gitSetup.sh](https://github.com/ngocdai94/itc-136/blob/master/gitSetup.sh)
 ```
