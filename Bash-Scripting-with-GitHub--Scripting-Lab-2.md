@@ -1,1 +1,1 @@
-### 
+# GitHub Setup Script
