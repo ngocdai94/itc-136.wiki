@@ -1,4 +1,4 @@
-# Instal Script to The Appropriate Location
+# Install Script to The Appropriate Location
 
 Require Source Codes: [installScript.sh](https://github.com/ngocdai94/itc-136/blob/master/installScript.sh) and [gitSetup.sh](https://github.com/ngocdai94/itc-136/blob/master/gitSetup.sh)
 
